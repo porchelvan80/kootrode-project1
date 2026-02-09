@@ -1,0 +1,193 @@
+/* 
+ * GRAND LUXE - Premium Styles 
+ */
+
+ :root {
+    --gold: #d4af37;
+    --gold-hover: #b4932a;
+    --dark-bg: #121212;
+    --dark-surface: #1e1e1e;
+    --glass-bg: rgba(30, 30, 30, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    background-color: var(--dark-bg);
+    font-family: 'Poppins', sans-serif;
+    color: #f8f9fa;
+    min-height: 100vh;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 20%);
+}
+
+/* Fonts */
+.font-cinzel {
+    font-family: 'Cinzel', serif;
+}
+
+.ls-1 {
+    letter-spacing: 1px;
+}
+
+/* Colors */
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.text-light-50 {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.bg-dark-2 {
+    background-color: var(--dark-surface) !important;
+}
+
+/* Glassmorphism */
+.bg-glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+}
+
+/* Buttons */
+.btn-gold {
+    background-color: var(--gold);
+    color: #000;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-hover);
+    color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-outline-gold {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--gold);
+    color: #000;
+}
+
+/* Navigation Pills */
+.nav-pills .nav-link {
+    color: rgba(255, 255, 255, 0.6);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s;
+}
+
+.nav-pills .nav-link:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--gold);
+    color: #000;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    border-color: var(--gold);
+}
+
+/* Menu Cards */
+.menu-card {
+    background: var(--dark-surface);
+    border: 1px solid var(--glass-border);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    height: 100%;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.menu-card img {
+    height: 160px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.05);
+}
+
+.menu-card .card-body {
+    position: relative;
+    z-index: 1;
+}
+
+/* Table Customization */
+.table-dark {
+    --bs-table-bg: transparent;
+    --bs-table-border-color: rgba(255,255,255,0.1);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(212, 175, 55, 0.05);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gold);
+}
+
+/* Print Styles */
+.dashed-line {
+    border: none;
+    border-top: 1px dashed #aaa;
+    margin: 10px 0;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #printModal, #printModal * {
+        visibility: visible;
+    }
+    #printModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .modal-dialog {
+        margin: 0;
+        max-width: 100%;
+    }
+    .modal-content {
+        border: none;
+        box-shadow: none;
+    }
+    .modal-footer, .modal-header .btn-close {
+        display: none;
+    }
+}
